@@ -1,5 +1,1 @@
-﻿season,nba_game_id,GAMEDATE,team_id,opponent_id,MATCHUP,game_id,designated_home_team,scheduled_start_utc,is_neutral_site,game_status,pregame_verified,lineup_status
-2026-27,0022601229,2026-12-08,ATL,BOS,ATL VS. BOS,ATL VS. BOS|2026-12-08,ATL,2026-12-09T00:00:00Z,False,1,False,not_collected
-2026-27,0022601229,2026-12-08,BOS,ATL,BOS @ ATL,BOS @ ATL|2026-12-08,ATL,2026-12-09T00:00:00Z,False,1,False,not_collected
-2026-27,0022601230,2026-12-08,MEM,SAS,MEM VS. SAS,MEM VS. SAS|2026-12-08,MEM,2026-12-09T02:30:00Z,False,1,False,not_collected
-2026-27,0022601230,2026-12-08,SAS,MEM,SAS @ MEM,SAS @ MEM|2026-12-08,MEM,2026-12-09T02:30:00Z,False,1,False,not_collected
+﻿season,nba_game_id,GAMEDATE,team_id,scheduled_start_utc,pregame_verified
