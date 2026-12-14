@@ -2,12 +2,12 @@
   "schema": 1,
   "season": "2026-27",
   "kind": "date_isolated_hypothetical_backtest",
-  "history_version": "20261213T005715795383Z",
-  "history_manifest_sha256": "e546270ee71f37f384783dbff2424389a4b7a23c4969a788feb5d5b2018c08c5",
-  "through": "2026-12-12",
-  "last_completed_date": "2026-12-12",
-  "collected_at_utc": "2026-12-13T00:59:47.392601+00:00",
-  "generated_at_utc": "2026-12-13T00:59:52.100799+00:00",
+  "history_version": "20261214T003626258498Z",
+  "history_manifest_sha256": "55690d15a2630c2943082f7c9e24170fed87d33aa5d1b37efbe98bb3929784c7",
+  "through": "2026-12-13",
+  "last_completed_date": "2026-12-13",
+  "collected_at_utc": "2026-12-14T00:38:57.361578+00:00",
+  "generated_at_utc": "2026-12-14T00:39:01.590697+00:00",
   "models": {
     "combined_prior25_w2": {
       "path": "outputs/week2/prior_season_profile_v9/models/February_combined_prior25_w2.joblib",
@@ -20,13 +20,13 @@
       "trained_through": "2026-01-31"
     }
   },
-  "eligible_rows": 5465,
-  "excluded_rows": 2403,
-  "source_rows": 7868,
+  "eligible_rows": 5672,
+  "excluded_rows": 2414,
+  "source_rows": 8086,
   "lineup_source_kind": "historical_postgame",
   "pregame_verified": false,
   "files": {
-    "predictions.csv": "e121dc4efe1c6fe00a770e5af4cbeaae08c2a57675e9292451dfc7fc6fd22731",
-    "excluded.csv": "65d6574f991a904f9dafc281ab1eb2d5ac15093487ea5015ba90fcb5b4991a3d"
+    "predictions.csv": "aabea5628a5b2311b5ec281f5c462856f390b78613cdde06549fbc776c254921",
+    "excluded.csv": "729b9f39f459e918a8591be860e931302b59c2a9cd4872366f11a35af8a3368f"
   }
 }

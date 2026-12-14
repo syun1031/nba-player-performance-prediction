@@ -1,27 +1,27 @@
 {
   "schema": 1,
   "season": "2026-27",
-  "version": "20261213T005715795383Z",
-  "through": "2026-12-12",
-  "collected_at_utc": "2026-12-13T00:59:47.392601+00:00",
-  "player_rows": 7868,
-  "team_rows": 712,
-  "completed_games": 356,
-  "last_completed_date": "2026-12-12",
+  "version": "20261214T003626258498Z",
+  "through": "2026-12-13",
+  "collected_at_utc": "2026-12-14T00:38:57.361578+00:00",
+  "player_rows": 8086,
+  "team_rows": 732,
+  "completed_games": 366,
+  "last_completed_date": "2026-12-13",
   "reconciled_game_ids": [],
   "unresolved_game_dates": [
-    "2026-12-12"
+    "2026-12-13"
   ],
-  "source_manifest_sha256": "4bf6bcb3b2f2f85f53ad5a5953296e423dfcdefe88b1d84bd4a661e1eff5cce4",
+  "source_manifest_sha256": "0dc8975ff65ce15b9da23ffedb1ff65863da7d3a4e5cacd15bc8c72bbb581ea1",
   "minute_feature_policy": "nearest integer minute, half-up; rounded-zero excluded from personal model history",
   "files": {
-    "conferences_2026_27.json": "3d2688fd6e221cc75d7f93c28237b1e67fdd25af6b13665ace21bb8a92a6d0b0",
-    "daily_index.json": "ab06d8aa5a353d51626ae5a6bee9cac776461ca10d9dc3ff7e92003a477f7273",
-    "pending_schedule.csv": "288a1583d6dc9e8d4a8afb37f3010a80d85a337f97fb01aec54868de7c28b5e2",
-    "player_games.csv": "496e8bd2174c8d815a8cf70319dac647d0ac3bba47521f37d08a1be8b6fdbfba",
+    "conferences_2026_27.json": "fe1459a2635bbff46bc386599876396aaa6f3f90895190589dce142abd8e1cac",
+    "daily_index.json": "6fa4178ef451a855f7ce12525e57d52b76b3191c53e72a2f03434c3c3d0e2120",
+    "pending_schedule.csv": "247f9d5cd2ee8760efecf30613f6f212a861e40e9a87d0276ca62a0709b9929c",
+    "player_games.csv": "6b4a4755cf5e36d4956c271269b9b5beb1b0a0a3b8336e70f16d366ce9c2003c",
     "previous_season_profiles.csv": "936bc71562291ffb89ef4f9daf455c0654a4fc6f6bd29f82ab6bd20fb433b969",
-    "status_resolution.json": "3052778da598e82e31193c177d3a8c7192facc3ff2a02061ef7638dd3cf26306",
-    "team_games.csv": "68eeca1aa604dfa9f7806f10f3ecbb9a3ae0cf9bc16bc5c977524677d45c1391"
+    "status_resolution.json": "9c3ef7c89da6ebe10548068a16291568af42b57ccc0bd84dcf846e139a68d7bd",
+    "team_games.csv": "0a4b1e7f2a4d48a0be45e0fb737a15b4c354bf28def75376a32bdcadeb77f801"
   },
   "models": {
     "combined_prior25_w2": {
