@@ -8392,3 +8392,23 @@
 2026-27,Trendon Watford,NOP,NOP @ LAL,2026-12-14,15.6,4,4,2,Trendon Watford,NOP,NOP @ LAL|2026-12-14,1630570,0022600365,Trendon Watford,0,0,0,LAL,15:36,historical_postgame,False
 2026-27,Yves Missi,NOP,NOP @ LAL,2026-12-14,16.583333333333332,6,8,1,Yves Missi,NOP,NOP @ LAL|2026-12-14,1642274,0022600365,Yves Missi,0,0,1,LAL,16:35,historical_postgame,False
 2026-27,Zion Williamson,NOP,NOP @ LAL,2026-12-14,33.75,24,5,3,Zion Williamson,NOP,NOP @ LAL|2026-12-14,1629627,0022600365,Zion Williamson,0,0,1,LAL,33:45,historical_postgame,False
+2026-27,Donovan Mitchell,CLE,CLE VS. SAS,2026-12-15,36.416666666666664,23,6,7,Donovan Mitchell,CLE,CLE VS. SAS|2026-12-15,1628378,0022600366,Donovan Mitchell,1,0,1,CLE,36:25,historical_postgame,False
+2026-27,Evan Mobley,CLE,CLE VS. SAS,2026-12-15,35.266666666666666,12,8,4,Evan Mobley,CLE,CLE VS. SAS|2026-12-15,1630596,0022600366,Evan Mobley,1,0,1,CLE,35:16,historical_postgame,False
+2026-27,James Harden,CLE,CLE VS. SAS,2026-12-15,35.88333333333333,24,5,9,James Harden,CLE,CLE VS. SAS|2026-12-15,201935,0022600366,James Harden,1,0,1,CLE,35:53,historical_postgame,False
+2026-27,Jarrett Allen,CLE,CLE VS. SAS,2026-12-15,31.916666666666668,15,12,2,Jarrett Allen,CLE,CLE VS. SAS|2026-12-15,1628386,0022600366,Jarrett Allen,1,0,1,CLE,31:55,historical_postgame,False
+2026-27,Jaylon Tyson,CLE,CLE VS. SAS,2026-12-15,12.5,0,0,0,Jaylon Tyson,CLE,CLE VS. SAS|2026-12-15,1642281,0022600366,Jaylon Tyson,1,0,0,CLE,12:30,historical_postgame,False
+2026-27,Meleek Thomas,CLE,CLE VS. SAS,2026-12-15,16.65,13,2,1,Meleek Thomas,CLE,CLE VS. SAS|2026-12-15,1643509,0022600366,Meleek Thomas,1,0,0,CLE,16:39,historical_postgame,False
+2026-27,Norchad Omier,CLE,CLE VS. SAS,2026-12-15,14.833333333333334,4,5,0,Norchad Omier,CLE,CLE VS. SAS|2026-12-15,1641807,0022600366,Norchad Omier,1,0,0,CLE,14:50,historical_postgame,False
+2026-27,Peyton Watson,CLE,CLE VS. SAS,2026-12-15,21.0,10,2,0,Peyton Watson,CLE,CLE VS. SAS|2026-12-15,1631212,0022600366,Peyton Watson,1,0,0,CLE,21:00,historical_postgame,False
+2026-27,Sam Merrill,CLE,CLE VS. SAS,2026-12-15,30.366666666666667,12,2,2,Sam Merrill,CLE,CLE VS. SAS|2026-12-15,1630241,0022600366,Sam Merrill,1,0,1,CLE,30:22,historical_postgame,False
+2026-27,Tyrese Proctor,CLE,CLE VS. SAS,2026-12-15,5.166666666666667,0,1,0,Tyrese Proctor,CLE,CLE VS. SAS|2026-12-15,1642878,0022600366,Tyrese Proctor,1,0,0,CLE,5:10,historical_postgame,False
+2026-27,Carter Bryant,SAS,SAS @ CLE,2026-12-15,26.283333333333335,5,3,3,Carter Bryant,SAS,SAS @ CLE|2026-12-15,1642868,0022600366,Carter Bryant,0,0,1,CLE,26:17,historical_postgame,False
+2026-27,Devin Vassell,SAS,SAS @ CLE,2026-12-15,36.1,16,2,0,Devin Vassell,SAS,SAS @ CLE|2026-12-15,1630170,0022600366,Devin Vassell,0,0,1,CLE,36:06,historical_postgame,False
+2026-27,Harrison Barnes,SAS,SAS @ CLE,2026-12-15,13.083333333333334,4,2,1,Harrison Barnes,SAS,SAS @ CLE|2026-12-15,203084,0022600366,Harrison Barnes,0,0,0,CLE,13:05,historical_postgame,False
+2026-27,Ja'Kobi Gillespie,SAS,SAS @ CLE,2026-12-15,10.533333333333333,0,1,2,Ja'Kobi Gillespie,SAS,SAS @ CLE|2026-12-15,1643551,0022600366,Ja'Kobi Gillespie,0,0,0,CLE,10:32,historical_postgame,False
+2026-27,Jordan McLaughlin,SAS,SAS @ CLE,2026-12-15,15.366666666666667,5,1,4,Jordan McLaughlin,SAS,SAS @ CLE|2026-12-15,1629162,0022600366,Jordan McLaughlin,0,0,0,CLE,15:22,historical_postgame,False
+2026-27,Julian Champagnie,SAS,SAS @ CLE,2026-12-15,32.1,6,4,2,Julian Champagnie,SAS,SAS @ CLE|2026-12-15,1630577,0022600366,Julian Champagnie,0,0,1,CLE,32:06,historical_postgame,False
+2026-27,Stephon Castle,SAS,SAS @ CLE,2026-12-15,35.81666666666667,23,6,14,Stephon Castle,SAS,SAS @ CLE|2026-12-15,1642264,0022600366,Stephon Castle,0,0,1,CLE,35:49,historical_postgame,False
+2026-27,Tarris Reed Jr.,SAS,SAS @ CLE,2026-12-15,18.15,8,4,0,Tarris Reed Jr.,SAS,SAS @ CLE|2026-12-15,1643542,0022600366,Tarris Reed Jr.,0,0,0,CLE,18:09,historical_postgame,False
+2026-27,Tobias Harris,SAS,SAS @ CLE,2026-12-15,21.583333333333332,11,6,2,Tobias Harris,SAS,SAS @ CLE|2026-12-15,202699,0022600366,Tobias Harris,0,0,0,CLE,21:35,historical_postgame,False
+2026-27,Victor Wembanyama,SAS,SAS @ CLE,2026-12-15,30.983333333333334,39,12,1,Victor Wembanyama,SAS,SAS @ CLE|2026-12-15,1641705,0022600366,Victor Wembanyama,0,0,1,CLE,30:59,historical_postgame,False
