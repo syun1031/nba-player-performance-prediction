@@ -1,27 +1,25 @@
 {
   "schema": 1,
   "season": "2026-27",
-  "version": "20261223T162041697935Z",
-  "through": "2026-12-23",
-  "collected_at_utc": "2026-12-23T16:24:14.187966+00:00",
-  "player_rows": 9612,
-  "team_rows": 874,
-  "completed_games": 437,
-  "last_completed_date": "2026-12-22",
+  "version": "20261224T161133885024Z",
+  "through": "2026-12-24",
+  "collected_at_utc": "2026-12-24T16:15:01.176883+00:00",
+  "player_rows": 9955,
+  "team_rows": 904,
+  "completed_games": 452,
+  "last_completed_date": "2026-12-23",
   "reconciled_game_ids": [],
-  "unresolved_game_dates": [
-    "2026-12-23"
-  ],
-  "source_manifest_sha256": "e0cbebcd811951c4cba82745dba816e117ec3ad90e72052fbe293e9b1b115d09",
+  "unresolved_game_dates": [],
+  "source_manifest_sha256": "d9dce20184300ec56630ae4219b095aee3b81ae4a099ce424d6308de48558630",
   "minute_feature_policy": "nearest integer minute, half-up; rounded-zero excluded from personal model history",
   "files": {
-    "conferences_2026_27.json": "b91e02525d54abd2c56fc97a7757c8a27f23f38c8e6bf8037b6b7b5f077097e5",
-    "daily_index.json": "b7945095ac7e5087b02e84bc5c2d8ce90883b02cf22ac7b4688572650b44bc56",
-    "pending_schedule.csv": "0edddb5428822b45288bb4756ffc25437ff449ea2b612ccd8fae72035c17e9e8",
-    "player_games.csv": "06bf08ba8a09f532bec16420b5e2c4ec23b12355af9039e5626e4b4688787ba1",
+    "conferences_2026_27.json": "97338873cb314585ad319210f6d615f5cb64f573ce0ab75dd8611066ef4a7950",
+    "daily_index.json": "cd59b18eb92f0f7b7ca1ba467106716dc5ac3f65dd49c75cb0a189ea98c17d68",
+    "pending_schedule.csv": "2492899bce09a06c854b95c35a101a6405b1947cbc6d043c55a1c7422e6a747b",
+    "player_games.csv": "cff2a88adbdcca5193a3d4ce4dce9c30f96563cff40e1774fe97453d338588de",
     "previous_season_profiles.csv": "936bc71562291ffb89ef4f9daf455c0654a4fc6f6bd29f82ab6bd20fb433b969",
     "status_resolution.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "team_games.csv": "2d393e49c9b44a8b841da5ebbc50d3a196f2aa89b2c0e32ec79927757049e167"
+    "team_games.csv": "11fb0dd4bccd05fa21b48ff9c2986dd15218560bbe82b83b30f016c02e62cd21"
   },
   "models": {
     "combined_prior25_w2": {
