@@ -1,27 +1,27 @@
 {
   "schema": 1,
   "season": "2026-27",
-  "version": "20261226T153354216929Z",
-  "through": "2026-12-26",
-  "collected_at_utc": "2026-12-26T15:37:30.529076+00:00",
-  "player_rows": 10068,
-  "team_rows": 914,
-  "completed_games": 457,
-  "last_completed_date": "2026-12-25",
+  "version": "20261227T155448955368Z",
+  "through": "2026-12-27",
+  "collected_at_utc": "2026-12-27T15:58:02.012895+00:00",
+  "player_rows": 10240,
+  "team_rows": 930,
+  "completed_games": 465,
+  "last_completed_date": "2026-12-26",
   "reconciled_game_ids": [],
   "unresolved_game_dates": [
-    "2026-12-26"
+    "2026-12-27"
   ],
-  "source_manifest_sha256": "0721b20e082f8c3102402e673813a09931b2d31de038a4f50662a380e7eeeb91",
+  "source_manifest_sha256": "2ca0839f0e1e1351808319eec7824002b7c01b0621e6c08fd058f94f1b7e5f14",
   "minute_feature_policy": "nearest integer minute, half-up; rounded-zero excluded from personal model history",
   "files": {
-    "conferences_2026_27.json": "519ae74db359eea77d5fd3f27ee7a89b63ac1261a047fed0a34188b2df31a130",
-    "daily_index.json": "3a20281710a64303685eb3f36ff2eb5bb501b580109374650afb489ef046b82c",
-    "pending_schedule.csv": "90660e64788720a05e8e849bb750b3456f749b6e4af59c781b5a7bcf557f0aef",
-    "player_games.csv": "988171c09a891392ab9817e900b61739aac4d7136f95ee846aca2b5c0df8ecab",
+    "conferences_2026_27.json": "5c474ac01c6082d32f202a1e560d5fb7ba8c2cc1d6887ac3a32c5dd64266685b",
+    "daily_index.json": "5a5fb7547628e06a81a982ea226995570ca2dab151c86ebae02fb077ef4d30b1",
+    "pending_schedule.csv": "e40c98056e74ff217ddf1a018e11380d7a2a1a3cd22b6e2c2171261435cbfd84",
+    "player_games.csv": "304b7dd1968e1f0823d95976e8036a4db7ce37832631c989e761a1d9d24c40b6",
     "previous_season_profiles.csv": "936bc71562291ffb89ef4f9daf455c0654a4fc6f6bd29f82ab6bd20fb433b969",
     "status_resolution.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "team_games.csv": "5477d47fa9d0846991b3897330a3de355e6ac707d97bd081fab577179ee73b2b"
+    "team_games.csv": "454090e527915ce7a7a38c6c48d2b6e956d6c04a2c0dbb24e1fbf410acb10e01"
   },
   "models": {
     "combined_prior25_w2": {
