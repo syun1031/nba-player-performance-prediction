@@ -10597,3 +10597,205 @@
 2026-27,Rudy Gobert,MIN,MIN @ DEN,2026-12-28,35.63333333333333,17,20,6,Rudy Gobert,MIN,MIN @ DEN|2026-12-28,203497,0022600461,Rudy Gobert,0,0,1,DEN,35:38,historical_postgame,False
 2026-27,Trey Lyles,MIN,MIN @ DEN,2026-12-28,24.233333333333334,8,4,4,Trey Lyles,MIN,MIN @ DEN|2026-12-28,1626168,0022600461,Trey Lyles,0,0,0,DEN,24:14,historical_postgame,False
 2026-27,Zyon Pullin,MIN,MIN @ DEN,2026-12-28,16.65,5,2,4,Zyon Pullin,MIN,MIN @ DEN|2026-12-28,1642389,0022600461,Zyon Pullin,0,0,0,DEN,16:39,historical_postgame,False
+2026-27,CJ McCollum,ATL,ATL VS. CHI,2026-12-29,17.583333333333332,2,3,1,CJ McCollum,ATL,ATL VS. CHI|2026-12-29,203468,0022600462,CJ McCollum,1,0,0,ATL,17:35,historical_postgame,False
+2026-27,Corey Kispert,ATL,ATL VS. CHI,2026-12-29,22.866666666666667,11,6,2,Corey Kispert,ATL,ATL VS. CHI|2026-12-29,1630557,0022600462,Corey Kispert,1,0,0,ATL,22:52,historical_postgame,False
+2026-27,Dyson Daniels,ATL,ATL VS. CHI,2026-12-29,35.85,18,15,7,Dyson Daniels,ATL,ATL VS. CHI|2026-12-29,1630700,0022600462,Dyson Daniels,1,0,1,ATL,35:51,historical_postgame,False
+2026-27,Jock Landale,ATL,ATL VS. CHI,2026-12-29,17.75,5,3,5,Jock Landale,ATL,ATL VS. CHI|2026-12-29,1629111,0022600462,Jock Landale,1,0,0,ATL,17:45,historical_postgame,False
+2026-27,Kingston Flemings,ATL,ATL VS. CHI,2026-12-29,30.416666666666668,16,3,5,Kingston Flemings,ATL,ATL VS. CHI|2026-12-29,1643412,0022600462,Kingston Flemings,1,0,1,ATL,30:25,historical_postgame,False
+2026-27,Luguentz Dort,ATL,ATL VS. CHI,2026-12-29,28.533333333333335,8,3,1,Luguentz Dort,ATL,ATL VS. CHI|2026-12-29,1629652,0022600462,Luguentz Dort,1,0,1,ATL,28:32,historical_postgame,False
+2026-27,Nickeil Alexander-Walker,ATL,ATL VS. CHI,2026-12-29,31.65,28,3,3,Nickeil Alexander-Walker,ATL,ATL VS. CHI|2026-12-29,1629638,0022600462,Nickeil Alexander-Walker,1,0,1,ATL,31:39,historical_postgame,False
+2026-27,Onyeka Okongwu,ATL,ATL VS. CHI,2026-12-29,29.183333333333334,15,8,0,Onyeka Okongwu,ATL,ATL VS. CHI|2026-12-29,1630168,0022600462,Onyeka Okongwu,1,0,1,ATL,29:11,historical_postgame,False
+2026-27,Zuby Ejiofor,ATL,ATL VS. CHI,2026-12-29,26.166666666666668,9,5,1,Zuby Ejiofor,ATL,ATL VS. CHI|2026-12-29,1643544,0022600462,Zuby Ejiofor,1,0,0,ATL,26:10,historical_postgame,False
+2026-27,Buddy Hield,CHI,CHI @ ATL,2026-12-29,22.566666666666666,12,1,3,Buddy Hield,CHI,CHI @ ATL|2026-12-29,1627741,0022600462,Buddy Hield,0,0,0,ATL,22:34,historical_postgame,False
+2026-27,Caleb Wilson,CHI,CHI @ ATL,2026-12-29,18.583333333333332,8,4,2,Caleb Wilson,CHI,CHI @ ATL|2026-12-29,1643410,0022600462,Caleb Wilson,0,0,0,ATL,18:35,historical_postgame,False
+2026-27,Isaac Okoro,CHI,CHI @ ATL,2026-12-29,21.7,6,0,2,Isaac Okoro,CHI,CHI @ ATL|2026-12-29,1630171,0022600462,Isaac Okoro,0,0,1,ATL,21:42,historical_postgame,False
+2026-27,Josh Giddey,CHI,CHI @ ATL,2026-12-29,30.266666666666666,15,11,12,Josh Giddey,CHI,CHI @ ATL|2026-12-29,1630581,0022600462,Josh Giddey,0,0,1,ATL,30:16,historical_postgame,False
+2026-27,Matas Buzelis,CHI,CHI @ ATL,2026-12-29,31.95,14,10,3,Matas Buzelis,CHI,CHI @ ATL|2026-12-29,1641824,0022600462,Matas Buzelis,0,0,1,ATL,31:57,historical_postgame,False
+2026-27,Nic Claxton,CHI,CHI @ ATL,2026-12-29,26.816666666666666,12,10,5,Nic Claxton,CHI,CHI @ ATL|2026-12-29,1629651,0022600462,Nic Claxton,0,0,1,ATL,26:49,historical_postgame,False
+2026-27,Noa Essengue,CHI,CHI @ ATL,2026-12-29,15.85,2,1,0,Noa Essengue,CHI,CHI @ ATL|2026-12-29,1642855,0022600462,Noa Essengue,0,0,0,ATL,15:51,historical_postgame,False
+2026-27,Norman Powell,CHI,CHI @ ATL,2026-12-29,27.016666666666666,17,3,0,Norman Powell,CHI,CHI @ ATL|2026-12-29,1626181,0022600462,Norman Powell,0,0,1,ATL,27:01,historical_postgame,False
+2026-27,Patrick Williams,CHI,CHI @ ATL,2026-12-29,5.75,6,1,1,Patrick Williams,CHI,CHI @ ATL|2026-12-29,1630172,0022600462,Patrick Williams,0,0,0,ATL,5:45,historical_postgame,False
+2026-27,Tre Jones,CHI,CHI @ ATL,2026-12-29,21.083333333333332,13,1,2,Tre Jones,CHI,CHI @ ATL|2026-12-29,1630200,0022600462,Tre Jones,0,0,0,ATL,21:05,historical_postgame,False
+2026-27,Zach Collins,CHI,CHI @ ATL,2026-12-29,18.416666666666668,6,4,2,Zach Collins,CHI,CHI @ ATL|2026-12-29,1628380,0022600462,Zach Collins,0,0,0,ATL,18:25,historical_postgame,False
+2026-27,Brandon Miller,CHA,CHA VS. ORL,2026-12-29,26.033333333333335,18,7,4,Brandon Miller,CHA,CHA VS. ORL|2026-12-29,1641706,0022600463,Brandon Miller,1,0,1,CHA,26:02,historical_postgame,False
+2026-27,Christian Anderson,CHA,CHA VS. ORL,2026-12-29,24.95,18,0,1,Christian Anderson,CHA,CHA VS. ORL|2026-12-29,1643515,0022600463,Christian Anderson,1,0,0,CHA,24:57,historical_postgame,False
+2026-27,Dennis Schröder,CHA,CHA VS. ORL,2026-12-29,27.983333333333334,13,4,5,Dennis Schröder,CHA,CHA VS. ORL|2026-12-29,203471,0022600463,Dennis Schröder,1,0,1,CHA,27:59,historical_postgame,False
+2026-27,Grant Williams,CHA,CHA VS. ORL,2026-12-29,23.166666666666668,2,2,1,Grant Williams,CHA,CHA VS. ORL|2026-12-29,1629684,0022600463,Grant Williams,1,0,0,CHA,23:10,historical_postgame,False
+2026-27,Grayson Allen,CHA,CHA VS. ORL,2026-12-29,25.516666666666666,11,4,3,Grayson Allen,CHA,CHA VS. ORL|2026-12-29,1628960,0022600463,Grayson Allen,1,0,1,CHA,25:31,historical_postgame,False
+2026-27,Hannes Steinbach,CHA,CHA VS. ORL,2026-12-29,3.683333333333333,0,2,0,Hannes Steinbach,CHA,CHA VS. ORL|2026-12-29,1643419,0022600463,Hannes Steinbach,1,0,0,CHA,3:41,historical_postgame,False
+2026-27,Liam McNeeley,CHA,CHA VS. ORL,2026-12-29,2.966666666666667,0,0,0,Liam McNeeley,CHA,CHA VS. ORL|2026-12-29,1642862,0022600463,Liam McNeeley,1,0,0,CHA,2:58,historical_postgame,False
+2026-27,Moussa Diabaté,CHA,CHA VS. ORL,2026-12-29,30.916666666666668,12,5,3,Moussa Diabaté,CHA,CHA VS. ORL|2026-12-29,1631217,0022600463,Moussa Diabaté,1,0,1,CHA,30:55,historical_postgame,False
+2026-27,Naz Reid,CHA,CHA VS. ORL,2026-12-29,30.716666666666665,20,10,5,Naz Reid,CHA,CHA VS. ORL|2026-12-29,1629675,0022600463,Naz Reid,1,0,1,CHA,30:43,historical_postgame,False
+2026-27,Ryan Kalkbrenner,CHA,CHA VS. ORL,2026-12-29,12.366666666666667,2,3,3,Ryan Kalkbrenner,CHA,CHA VS. ORL|2026-12-29,1641750,0022600463,Ryan Kalkbrenner,1,0,0,CHA,12:22,historical_postgame,False
+2026-27,Sion James,CHA,CHA VS. ORL,2026-12-29,23.733333333333334,6,7,0,Sion James,CHA,CHA VS. ORL|2026-12-29,1642883,0022600463,Sion James,1,0,0,CHA,23:44,historical_postgame,False
+2026-27,Tidjane Salaün,CHA,CHA VS. ORL,2026-12-29,7.966666666666667,0,2,1,Tidjane Salaün,CHA,CHA VS. ORL|2026-12-29,1642275,0022600463,Tidjane Salaün,1,0,0,CHA,7:58,historical_postgame,False
+2026-27,Alex Morales,ORL,ORL @ CHA,2026-12-29,3.683333333333333,0,0,0,Alex Morales,ORL,ORL @ CHA|2026-12-29,1631457,0022600463,Alex Morales,0,0,0,CHA,3:41,historical_postgame,False
+2026-27,Anthony Black,ORL,ORL @ CHA,2026-12-29,30.183333333333334,5,5,6,Anthony Black,ORL,ORL @ CHA|2026-12-29,1641710,0022600463,Anthony Black,0,0,0,CHA,30:11,historical_postgame,False
+2026-27,Colin Castleton,ORL,ORL @ CHA,2026-12-29,3.683333333333333,4,0,0,Colin Castleton,ORL,ORL @ CHA|2026-12-29,1630658,0022600463,Colin Castleton,0,0,0,CHA,3:41,historical_postgame,False
+2026-27,Desmond Bane,ORL,ORL @ CHA,2026-12-29,26.866666666666667,3,3,1,Desmond Bane,ORL,ORL @ CHA|2026-12-29,1630217,0022600463,Desmond Bane,0,0,1,CHA,26:52,historical_postgame,False
+2026-27,Jalen Suggs,ORL,ORL @ CHA,2026-12-29,32.05,10,3,3,Jalen Suggs,ORL,ORL @ CHA|2026-12-29,1630591,0022600463,Jalen Suggs,0,0,1,CHA,32:03,historical_postgame,False
+2026-27,Jamal Cain,ORL,ORL @ CHA,2026-12-29,24.033333333333335,9,5,1,Jamal Cain,ORL,ORL @ CHA|2026-12-29,1631288,0022600463,Jamal Cain,0,0,0,CHA,24:02,historical_postgame,False
+2026-27,Jase Richardson,ORL,ORL @ CHA,2026-12-29,3.683333333333333,0,0,1,Jase Richardson,ORL,ORL @ CHA|2026-12-29,1642859,0022600463,Jase Richardson,0,0,0,CHA,3:41,historical_postgame,False
+2026-27,Jevon Carter,ORL,ORL @ CHA,2026-12-29,3.683333333333333,2,0,0,Jevon Carter,ORL,ORL @ CHA|2026-12-29,1628975,0022600463,Jevon Carter,0,0,0,CHA,3:41,historical_postgame,False
+2026-27,Kevin Porter Jr.,ORL,ORL @ CHA,2026-12-29,23.8,19,3,4,Kevin Porter Jr.,ORL,ORL @ CHA|2026-12-29,1629645,0022600463,Kevin Porter Jr.,0,0,0,CHA,23:48,historical_postgame,False
+2026-27,Nikola Vučević,ORL,ORL @ CHA,2026-12-29,25.2,11,7,1,Nikola Vučević,ORL,ORL @ CHA|2026-12-29,202696,0022600463,Nikola Vučević,0,0,1,CHA,25:12,historical_postgame,False
+2026-27,Tristan da Silva,ORL,ORL @ CHA,2026-12-29,34.68333333333333,10,8,1,Tristan da Silva,ORL,ORL @ CHA|2026-12-29,1641783,0022600463,Tristan da Silva,0,0,1,CHA,34:41,historical_postgame,False
+2026-27,Wendell Carter Jr.,ORL,ORL @ CHA,2026-12-29,28.45,6,6,1,Wendell Carter Jr.,ORL,ORL @ CHA|2026-12-29,1628976,0022600463,Wendell Carter Jr.,0,0,1,CHA,28:27,historical_postgame,False
+2026-27,Aaron Nesmith,IND,IND VS. LAC,2026-12-29,34.7,14,5,5,Aaron Nesmith,IND,IND VS. LAC|2026-12-29,1630174,0022600464,Aaron Nesmith,1,0,1,IND,34:42,historical_postgame,False
+2026-27,Andrew Nembhard,IND,IND VS. LAC,2026-12-29,32.71666666666667,10,0,9,Andrew Nembhard,IND,IND VS. LAC|2026-12-29,1629614,0022600464,Andrew Nembhard,1,0,1,IND,32:43,historical_postgame,False
+2026-27,Blake Wesley,IND,IND VS. LAC,2026-12-29,13.9,12,3,2,Blake Wesley,IND,IND VS. LAC|2026-12-29,1631104,0022600464,Blake Wesley,1,0,0,IND,13:54,historical_postgame,False
+2026-27,Ivica Zubac,IND,IND VS. LAC,2026-12-29,25.45,11,11,0,Ivica Zubac,IND,IND VS. LAC|2026-12-29,1627826,0022600464,Ivica Zubac,1,0,1,IND,25:27,historical_postgame,False
+2026-27,Jalen Slawson,IND,IND VS. LAC,2026-12-29,11.966666666666667,6,4,0,Jalen Slawson,IND,IND VS. LAC|2026-12-29,1641771,0022600464,Jalen Slawson,1,0,0,IND,11:58,historical_postgame,False
+2026-27,Jay Huff,IND,IND VS. LAC,2026-12-29,3.0,0,1,1,Jay Huff,IND,IND VS. LAC|2026-12-29,1630643,0022600464,Jay Huff,1,0,0,IND,3:00,historical_postgame,False
+2026-27,Johnny Furphy,IND,IND VS. LAC,2026-12-29,8.85,4,1,0,Johnny Furphy,IND,IND VS. LAC|2026-12-29,1642277,0022600464,Johnny Furphy,1,0,0,IND,8:51,historical_postgame,False
+2026-27,Kelly Oubre Jr.,IND,IND VS. LAC,2026-12-29,33.016666666666666,19,2,3,Kelly Oubre Jr.,IND,IND VS. LAC|2026-12-29,1626162,0022600464,Kelly Oubre Jr.,1,0,1,IND,33:01,historical_postgame,False
+2026-27,Larry Nance Jr.,IND,IND VS. LAC,2026-12-29,7.55,0,1,0,Larry Nance Jr.,IND,IND VS. LAC|2026-12-29,1626204,0022600464,Larry Nance Jr.,1,0,0,IND,7:33,historical_postgame,False
+2026-27,Obi Toppin,IND,IND VS. LAC,2026-12-29,20.6,18,3,4,Obi Toppin,IND,IND VS. LAC|2026-12-29,1630167,0022600464,Obi Toppin,1,0,0,IND,20:36,historical_postgame,False
+2026-27,Pascal Siakam,IND,IND VS. LAC,2026-12-29,32.96666666666667,26,3,3,Pascal Siakam,IND,IND VS. LAC|2026-12-29,1627783,0022600464,Pascal Siakam,1,0,1,IND,32:58,historical_postgame,False
+2026-27,T.J. McConnell,IND,IND VS. LAC,2026-12-29,15.283333333333333,0,3,5,T.J. McConnell,IND,IND VS. LAC|2026-12-29,204456,0022600464,T.J. McConnell,1,0,0,IND,15:17,historical_postgame,False
+2026-27,Aaron Gordon,LAC,LAC @ IND,2026-12-29,28.866666666666667,21,10,1,Aaron Gordon,LAC,LAC @ IND|2026-12-29,203932,0022600464,Aaron Gordon,0,0,1,IND,28:52,historical_postgame,False
+2026-27,Baba Miller,LAC,LAC @ IND,2026-12-29,19.233333333333334,19,5,2,Baba Miller,LAC,LAC @ IND|2026-12-29,1642394,0022600464,Baba Miller,0,0,0,IND,19:14,historical_postgame,False
+2026-27,Brandon Ingram,LAC,LAC @ IND,2026-12-29,34.6,18,4,6,Brandon Ingram,LAC,LAC @ IND|2026-12-29,1627742,0022600464,Brandon Ingram,0,0,1,IND,34:36,historical_postgame,False
+2026-27,Brook Lopez,LAC,LAC @ IND,2026-12-29,23.15,3,7,2,Brook Lopez,LAC,LAC @ IND|2026-12-29,201572,0022600464,Brook Lopez,0,0,1,IND,23:09,historical_postgame,False
+2026-27,Gradey Dick,LAC,LAC @ IND,2026-12-29,14.833333333333334,3,0,1,Gradey Dick,LAC,LAC @ IND|2026-12-29,1641711,0022600464,Gradey Dick,0,0,0,IND,14:50,historical_postgame,False
+2026-27,Jalen Pickett,LAC,LAC @ IND,2026-12-29,15.366666666666667,7,3,6,Jalen Pickett,LAC,LAC @ IND|2026-12-29,1629618,0022600464,Jalen Pickett,0,0,0,IND,15:22,historical_postgame,False
+2026-27,Keaton Wagler,LAC,LAC @ IND,2026-12-29,29.25,21,3,1,Keaton Wagler,LAC,LAC @ IND|2026-12-29,1643413,0022600464,Keaton Wagler,0,0,1,IND,29:15,historical_postgame,False
+2026-27,Kobe Sanders,LAC,LAC @ IND,2026-12-29,27.1,6,2,1,Kobe Sanders,LAC,LAC @ IND|2026-12-29,1642920,0022600464,Kobe Sanders,0,0,1,IND,27:06,historical_postgame,False
+2026-27,Max Strus,LAC,LAC @ IND,2026-12-29,31.0,14,5,4,Max Strus,LAC,LAC @ IND|2026-12-29,1629622,0022600464,Max Strus,0,0,0,IND,30:60,historical_postgame,False
+2026-27,Yanic Konan Niederhäuser,LAC,LAC @ IND,2026-12-29,16.6,6,7,0,Yanic Konan Niederhäuser,LAC,LAC @ IND|2026-12-29,1642949,0022600464,Yanic Konan Niederhäuser,0,0,0,IND,16:36,historical_postgame,False
+2026-27,Caleb Martin,DAL,DAL VS. MIA,2026-12-29,23.45,3,5,2,Caleb Martin,DAL,DAL VS. MIA|2026-12-29,1628997,0022600465,Caleb Martin,1,0,1,DAL,23:27,historical_postgame,False
+2026-27,Cooper Flagg,DAL,DAL VS. MIA,2026-12-29,37.0,39,11,10,Cooper Flagg,DAL,DAL VS. MIA|2026-12-29,1642843,0022600465,Cooper Flagg,1,0,1,DAL,37:00,historical_postgame,False
+2026-27,Daniel Gafford,DAL,DAL VS. MIA,2026-12-29,32.4,4,4,2,Daniel Gafford,DAL,DAL VS. MIA|2026-12-29,1629655,0022600465,Daniel Gafford,1,0,1,DAL,32:24,historical_postgame,False
+2026-27,Max Christie,DAL,DAL VS. MIA,2026-12-29,18.666666666666668,3,3,2,Max Christie,DAL,DAL VS. MIA|2026-12-29,1631108,0022600465,Max Christie,1,0,0,DAL,18:40,historical_postgame,False
+2026-27,Morez Johnson Jr.,DAL,DAL VS. MIA,2026-12-29,27.133333333333333,9,6,0,Morez Johnson Jr.,DAL,DAL VS. MIA|2026-12-29,1643516,0022600465,Morez Johnson Jr.,1,0,1,DAL,27:08,historical_postgame,False
+2026-27,Naji Marshall,DAL,DAL VS. MIA,2026-12-29,23.7,15,3,4,Naji Marshall,DAL,DAL VS. MIA|2026-12-29,1630230,0022600465,Naji Marshall,1,0,0,DAL,23:42,historical_postgame,False
+2026-27,Santi Aldama,DAL,DAL VS. MIA,2026-12-29,31.983333333333334,24,5,2,Santi Aldama,DAL,DAL VS. MIA|2026-12-29,1630583,0022600465,Santi Aldama,1,0,0,DAL,31:59,historical_postgame,False
+2026-27,Sergio de Larrea,DAL,DAL VS. MIA,2026-12-29,9.3,4,1,2,Sergio de Larrea,DAL,DAL VS. MIA|2026-12-29,1643547,0022600465,Sergio de Larrea,1,0,0,DAL,9:18,historical_postgame,False
+2026-27,Walter Clayton Jr.,DAL,DAL VS. MIA,2026-12-29,8.95,1,1,0,Walter Clayton Jr.,DAL,DAL VS. MIA|2026-12-29,1642383,0022600465,Walter Clayton Jr.,1,0,0,DAL,8:57,historical_postgame,False
+2026-27,Zaccharie Risacher,DAL,DAL VS. MIA,2026-12-29,27.416666666666668,13,4,1,Zaccharie Risacher,DAL,DAL VS. MIA|2026-12-29,1642258,0022600465,Zaccharie Risacher,1,0,1,DAL,27:25,historical_postgame,False
+2026-27,Andrew Wiggins,MIA,MIA @ DAL,2026-12-29,6.216666666666667,0,0,1,Andrew Wiggins,MIA,MIA @ DAL|2026-12-29,203952,0022600465,Andrew Wiggins,0,0,0,DAL,6:13,historical_postgame,False
+2026-27,Bam Adebayo,MIA,MIA @ DAL,2026-12-29,35.61666666666667,17,6,3,Bam Adebayo,MIA,MIA @ DAL|2026-12-29,1628389,0022600465,Bam Adebayo,0,0,1,DAL,35:37,historical_postgame,False
+2026-27,Bobby Portis Jr.,MIA,MIA @ DAL,2026-12-29,4.15,0,0,1,Bobby Portis Jr.,MIA,MIA @ DAL|2026-12-29,1626171,0022600465,Bobby Portis Jr.,0,0,0,DAL,4:09,historical_postgame,False
+2026-27,Davion Mitchell,MIA,MIA @ DAL,2026-12-29,37.266666666666666,11,4,9,Davion Mitchell,MIA,MIA @ DAL|2026-12-29,1630558,0022600465,Davion Mitchell,0,0,1,DAL,37:16,historical_postgame,False
+2026-27,Dru Smith,MIA,MIA @ DAL,2026-12-29,8.633333333333333,5,1,0,Dru Smith,MIA,MIA @ DAL|2026-12-29,1630696,0022600465,Dru Smith,0,0,0,DAL,8:38,historical_postgame,False
+2026-27,Giannis Antetokounmpo,MIA,MIA @ DAL,2026-12-29,34.36666666666667,12,9,4,Giannis Antetokounmpo,MIA,MIA @ DAL|2026-12-29,203507,0022600465,Giannis Antetokounmpo,0,0,1,DAL,34:22,historical_postgame,False
+2026-27,Klay Thompson,MIA,MIA @ DAL,2026-12-29,26.166666666666668,13,1,1,Klay Thompson,MIA,MIA @ DAL|2026-12-29,202691,0022600465,Klay Thompson,0,0,1,DAL,26:10,historical_postgame,False
+2026-27,Myron Gardner,MIA,MIA @ DAL,2026-12-29,25.583333333333332,17,7,1,Myron Gardner,MIA,MIA @ DAL|2026-12-29,1642066,0022600465,Myron Gardner,0,0,0,DAL,25:35,historical_postgame,False
+2026-27,Nikola Jović,MIA,MIA @ DAL,2026-12-29,21.866666666666667,6,4,4,Nikola Jović,MIA,MIA @ DAL|2026-12-29,1631107,0022600465,Nikola Jović,0,0,0,DAL,21:52,historical_postgame,False
+2026-27,Pelle Larsson,MIA,MIA @ DAL,2026-12-29,18.3,10,3,1,Pelle Larsson,MIA,MIA @ DAL|2026-12-29,1641796,0022600465,Pelle Larsson,0,0,1,DAL,18:18,historical_postgame,False
+2026-27,Ryan Conwell,MIA,MIA @ DAL,2026-12-29,4.166666666666667,0,0,0,Ryan Conwell,MIA,MIA @ DAL|2026-12-29,1643553,0022600465,Ryan Conwell,0,0,0,DAL,4:10,historical_postgame,False
+2026-27,Tim Hardaway Jr.,MIA,MIA @ DAL,2026-12-29,17.666666666666668,8,0,1,Tim Hardaway Jr.,MIA,MIA @ DAL|2026-12-29,203501,0022600465,Tim Hardaway Jr.,0,0,0,DAL,17:40,historical_postgame,False
+2026-27,Cam Spencer,MEM,MEM VS. SAS,2026-12-29,34.333333333333336,12,5,8,Cam Spencer,MEM,MEM VS. SAS|2026-12-29,1642285,0022600466,Cam Spencer,1,0,1,MEM,34:20,historical_postgame,False
+2026-27,Cameron Boozer,MEM,MEM VS. SAS,2026-12-29,25.066666666666666,2,3,5,Cameron Boozer,MEM,MEM VS. SAS|2026-12-29,1643409,0022600466,Cameron Boozer,1,0,1,MEM,25:04,historical_postgame,False
+2026-27,Cedric Coward,MEM,MEM VS. SAS,2026-12-29,33.916666666666664,19,6,4,Cedric Coward,MEM,MEM VS. SAS|2026-12-29,1642907,0022600466,Cedric Coward,1,0,1,MEM,33:55,historical_postgame,False
+2026-27,Isaiah Stewart,MEM,MEM VS. SAS,2026-12-29,17.2,16,5,0,Isaiah Stewart,MEM,MEM VS. SAS|2026-12-29,1630191,0022600466,Isaiah Stewart,1,0,0,MEM,17:12,historical_postgame,False
+2026-27,Javon Small,MEM,MEM VS. SAS,2026-12-29,13.666666666666666,2,2,3,Javon Small,MEM,MEM VS. SAS|2026-12-29,1642914,0022600466,Javon Small,1,0,0,MEM,13:40,historical_postgame,False
+2026-27,Jaylen Wells,MEM,MEM VS. SAS,2026-12-29,24.883333333333333,15,7,0,Jaylen Wells,MEM,MEM VS. SAS|2026-12-29,1642377,0022600466,Jaylen Wells,1,0,1,MEM,24:53,historical_postgame,False
+2026-27,Jerami Grant,MEM,MEM VS. SAS,2026-12-29,21.333333333333332,5,3,0,Jerami Grant,MEM,MEM VS. SAS|2026-12-29,203924,0022600466,Jerami Grant,1,0,0,MEM,21:20,historical_postgame,False
+2026-27,Olivier-Maxence Prosper,MEM,MEM VS. SAS,2026-12-29,6.95,4,1,2,Olivier-Maxence Prosper,MEM,MEM VS. SAS|2026-12-29,1641765,0022600466,Olivier-Maxence Prosper,1,0,0,MEM,6:57,historical_postgame,False
+2026-27,Scotty Pippen Jr.,MEM,MEM VS. SAS,2026-12-29,18.3,7,5,1,Scotty Pippen Jr.,MEM,MEM VS. SAS|2026-12-29,1630590,0022600466,Scotty Pippen Jr.,1,0,0,MEM,18:18,historical_postgame,False
+2026-27,Taylor Hendricks,MEM,MEM VS. SAS,2026-12-29,23.5,11,5,0,Taylor Hendricks,MEM,MEM VS. SAS|2026-12-29,1641707,0022600466,Taylor Hendricks,1,0,0,MEM,23:30,historical_postgame,False
+2026-27,Zach Edey,MEM,MEM VS. SAS,2026-12-29,20.85,11,5,0,Zach Edey,MEM,MEM VS. SAS|2026-12-29,1641744,0022600466,Zach Edey,1,0,1,MEM,20:51,historical_postgame,False
+2026-27,Carter Bryant,SAS,SAS @ MEM,2026-12-29,20.716666666666665,18,3,1,Carter Bryant,SAS,SAS @ MEM|2026-12-29,1642868,0022600466,Carter Bryant,0,0,0,MEM,20:43,historical_postgame,False
+2026-27,Devin Vassell,SAS,SAS @ MEM,2026-12-29,29.283333333333335,8,3,7,Devin Vassell,SAS,SAS @ MEM|2026-12-29,1630170,0022600466,Devin Vassell,0,0,1,MEM,29:17,historical_postgame,False
+2026-27,Dylan Harper,SAS,SAS @ MEM,2026-12-29,33.333333333333336,20,6,6,Dylan Harper,SAS,SAS @ MEM|2026-12-29,1642844,0022600466,Dylan Harper,0,0,1,MEM,33:20,historical_postgame,False
+2026-27,Ja'Kobi Gillespie,SAS,SAS @ MEM,2026-12-29,17.95,3,0,3,Ja'Kobi Gillespie,SAS,SAS @ MEM|2026-12-29,1643551,0022600466,Ja'Kobi Gillespie,0,0,0,MEM,17:57,historical_postgame,False
+2026-27,Jordan McLaughlin,SAS,SAS @ MEM,2026-12-29,8.466666666666667,0,2,2,Jordan McLaughlin,SAS,SAS @ MEM|2026-12-29,1629162,0022600466,Jordan McLaughlin,0,0,0,MEM,8:28,historical_postgame,False
+2026-27,Julian Champagnie,SAS,SAS @ MEM,2026-12-29,27.683333333333334,10,6,1,Julian Champagnie,SAS,SAS @ MEM|2026-12-29,1630577,0022600466,Julian Champagnie,0,0,1,MEM,27:41,historical_postgame,False
+2026-27,Luke Kornet,SAS,SAS @ MEM,2026-12-29,20.383333333333333,8,6,0,Luke Kornet,SAS,SAS @ MEM|2026-12-29,1628436,0022600466,Luke Kornet,0,0,0,MEM,20:23,historical_postgame,False
+2026-27,Stephon Castle,SAS,SAS @ MEM,2026-12-29,29.233333333333334,19,6,8,Stephon Castle,SAS,SAS @ MEM|2026-12-29,1642264,0022600466,Stephon Castle,0,0,1,MEM,29:14,historical_postgame,False
+2026-27,Tobias Harris,SAS,SAS @ MEM,2026-12-29,25.333333333333332,12,7,1,Tobias Harris,SAS,SAS @ MEM|2026-12-29,202699,0022600466,Tobias Harris,0,0,0,MEM,25:20,historical_postgame,False
+2026-27,Victor Wembanyama,SAS,SAS @ MEM,2026-12-29,27.616666666666667,25,9,4,Victor Wembanyama,SAS,SAS @ MEM|2026-12-29,1641705,0022600466,Victor Wembanyama,0,0,1,MEM,27:37,historical_postgame,False
+2026-27,AJ Green,MIL,MIL @ OKC,2026-12-29,33.1,6,1,5,AJ Green,MIL,MIL @ OKC|2026-12-29,1631260,0022600467,AJ Green,0,0,1,OKC,33:06,historical_postgame,False
+2026-27,Brayden Burries,MIL,MIL @ OKC,2026-12-29,37.45,24,5,4,Brayden Burries,MIL,MIL @ OKC|2026-12-29,1643415,0022600467,Brayden Burries,0,0,1,OKC,37:27,historical_postgame,False
+2026-27,Cormac Ryan,MIL,MIL @ OKC,2026-12-29,5.7,0,0,1,Cormac Ryan,MIL,MIL @ OKC|2026-12-29,1642504,0022600467,Cormac Ryan,0,0,0,OKC,5:42,historical_postgame,False
+2026-27,Jericho Sims,MIL,MIL @ OKC,2026-12-29,12.0,0,2,3,Jericho Sims,MIL,MIL @ OKC|2026-12-29,1630579,0022600467,Jericho Sims,0,0,0,OKC,12:00,historical_postgame,False
+2026-27,Kasparas Jakučionis,MIL,MIL @ OKC,2026-12-29,17.433333333333334,13,3,2,Kasparas Jakučionis,MIL,MIL @ OKC|2026-12-29,1642857,0022600467,Kasparas Jakučionis,0,0,0,OKC,17:26,historical_postgame,False
+2026-27,Kel'el Ware,MIL,MIL @ OKC,2026-12-29,36.0,17,10,4,Kel'el Ware,MIL,MIL @ OKC|2026-12-29,1642276,0022600467,Kel'el Ware,0,0,1,OKC,36:00,historical_postgame,False
+2026-27,Nate Ament,MIL,MIL @ OKC,2026-12-29,27.433333333333334,11,5,0,Nate Ament,MIL,MIL @ OKC|2026-12-29,1643417,0022600467,Nate Ament,0,0,1,OKC,27:26,historical_postgame,False
+2026-27,Ousmane Dieng,MIL,MIL @ OKC,2026-12-29,23.45,9,3,5,Ousmane Dieng,MIL,MIL @ OKC|2026-12-29,1631172,0022600467,Ousmane Dieng,0,0,0,OKC,23:27,historical_postgame,False
+2026-27,Pete Nance,MIL,MIL @ OKC,2026-12-29,11.25,3,2,0,Pete Nance,MIL,MIL @ OKC|2026-12-29,1631250,0022600467,Pete Nance,0,0,0,OKC,11:15,historical_postgame,False
+2026-27,Tyler Herro,MIL,MIL @ OKC,2026-12-29,36.166666666666664,21,7,4,Tyler Herro,MIL,MIL @ OKC|2026-12-29,1629639,0022600467,Tyler Herro,0,0,1,OKC,36:10,historical_postgame,False
+2026-27,Aday Mara,OKC,OKC VS. MIL,2026-12-29,30.4,13,11,3,Aday Mara,OKC,OKC VS. MIL|2026-12-29,1643530,0022600467,Aday Mara,1,0,0,OKC,30:24,historical_postgame,False
+2026-27,Alex Caruso,OKC,OKC VS. MIL,2026-12-29,29.266666666666666,11,5,6,Alex Caruso,OKC,OKC VS. MIL|2026-12-29,1627936,0022600467,Alex Caruso,1,0,1,OKC,29:16,historical_postgame,False
+2026-27,Bennett Stirtz,OKC,OKC VS. MIL,2026-12-29,23.716666666666665,13,4,1,Bennett Stirtz,OKC,OKC VS. MIL|2026-12-29,1642892,0022600467,Bennett Stirtz,1,0,0,OKC,23:43,historical_postgame,False
+2026-27,Brooks Barnhizer,OKC,OKC VS. MIL,2026-12-29,1.0166666666666666,0,0,0,Brooks Barnhizer,OKC,OKC VS. MIL|2026-12-29,1642964,0022600467,Brooks Barnhizer,1,0,0,OKC,1:01,historical_postgame,False
+2026-27,Isaiah Hartenstein,OKC,OKC VS. MIL,2026-12-29,31.633333333333333,16,8,4,Isaiah Hartenstein,OKC,OKC VS. MIL|2026-12-29,1628392,0022600467,Isaiah Hartenstein,1,0,1,OKC,31:38,historical_postgame,False
+2026-27,Jared McCain,OKC,OKC VS. MIL,2026-12-29,31.916666666666668,16,1,2,Jared McCain,OKC,OKC VS. MIL|2026-12-29,1642272,0022600467,Jared McCain,1,0,1,OKC,31:55,historical_postgame,False
+2026-27,Josh Dix,OKC,OKC VS. MIL,2026-12-29,4.266666666666667,0,0,0,Josh Dix,OKC,OKC VS. MIL|2026-12-29,1643717,0022600467,Josh Dix,1,0,0,OKC,4:16,historical_postgame,False
+2026-27,Kenrich Williams,OKC,OKC VS. MIL,2026-12-29,22.966666666666665,5,1,0,Kenrich Williams,OKC,OKC VS. MIL|2026-12-29,1629026,0022600467,Kenrich Williams,1,0,1,OKC,22:58,historical_postgame,False
+2026-27,Nikola Topić,OKC,OKC VS. MIL,2026-12-29,16.766666666666666,2,1,2,Nikola Topić,OKC,OKC VS. MIL|2026-12-29,1642260,0022600467,Nikola Topić,1,0,0,OKC,16:46,historical_postgame,False
+2026-27,Nique Clifford,OKC,OKC VS. MIL,2026-12-29,12.633333333333333,0,1,1,Nique Clifford,OKC,OKC VS. MIL|2026-12-29,1642363,0022600467,Nique Clifford,1,0,0,OKC,12:38,historical_postgame,False
+2026-27,Shai Gilgeous-Alexander,OKC,OKC VS. MIL,2026-12-29,35.416666666666664,40,2,9,Shai Gilgeous-Alexander,OKC,OKC VS. MIL|2026-12-29,1628983,0022600467,Shai Gilgeous-Alexander,1,0,1,OKC,35:25,historical_postgame,False
+2026-27,Danny Wolf,BKN,BKN @ POR,2026-12-29,27.266666666666666,14,2,3,Danny Wolf,BKN,BKN @ POR|2026-12-29,1642874,0022600468,Danny Wolf,0,0,1,POR,27:16,historical_postgame,False
+2026-27,Day'Ron Sharpe,BKN,BKN @ POR,2026-12-29,28.633333333333333,5,9,5,Day'Ron Sharpe,BKN,BKN @ POR|2026-12-29,1630549,0022600468,Day'Ron Sharpe,0,0,1,POR,28:38,historical_postgame,False
+2026-27,Egor Dëmin,BKN,BKN @ POR,2026-12-29,13.233333333333333,6,2,2,Egor Dëmin,BKN,BKN @ POR|2026-12-29,1642856,0022600468,Egor Dëmin,0,0,0,POR,13:14,historical_postgame,False
+2026-27,Grant Nelson,BKN,BKN @ POR,2026-12-29,8.833333333333334,4,1,2,Grant Nelson,BKN,BKN @ POR|2026-12-29,1641761,0022600468,Grant Nelson,0,0,0,POR,8:50,historical_postgame,False
+2026-27,Jordan Poole,BKN,BKN @ POR,2026-12-29,19.116666666666667,17,1,3,Jordan Poole,BKN,BKN @ POR|2026-12-29,1629673,0022600468,Jordan Poole,0,0,0,POR,19:07,historical_postgame,False
+2026-27,Josh Minott,BKN,BKN @ POR,2026-12-29,0.25,0,0,0,Josh Minott,BKN,BKN @ POR|2026-12-29,1631169,0022600468,Josh Minott,0,0,0,POR,0:15,historical_postgame,False
+2026-27,Joshua Jefferson,BKN,BKN @ POR,2026-12-29,14.5,9,1,2,Joshua Jefferson,BKN,BKN @ POR|2026-12-29,1643538,0022600468,Joshua Jefferson,0,0,0,POR,14:30,historical_postgame,False
+2026-27,Julius Randle,BKN,BKN @ POR,2026-12-29,34.766666666666666,26,6,4,Julius Randle,BKN,BKN @ POR|2026-12-29,203944,0022600468,Julius Randle,0,0,1,POR,34:46,historical_postgame,False
+2026-27,Keon Ellis,BKN,BKN @ POR,2026-12-29,3.1166666666666667,0,0,0,Keon Ellis,BKN,BKN @ POR|2026-12-29,1631165,0022600468,Keon Ellis,0,0,0,POR,3:07,historical_postgame,False
+2026-27,Mikel Brown Jr.,BKN,BKN @ POR,2026-12-29,28.033333333333335,13,1,1,Mikel Brown Jr.,BKN,BKN @ POR|2026-12-29,1643414,0022600468,Mikel Brown Jr.,0,0,1,POR,28:02,historical_postgame,False
+2026-27,Moritz Wagner,BKN,BKN @ POR,2026-12-29,10.533333333333333,6,4,1,Moritz Wagner,BKN,BKN @ POR|2026-12-29,1629021,0022600468,Moritz Wagner,0,0,0,POR,10:32,historical_postgame,False
+2026-27,Noah Clowney,BKN,BKN @ POR,2026-12-29,7.966666666666667,2,2,2,Noah Clowney,BKN,BKN @ POR|2026-12-29,1641730,0022600468,Noah Clowney,0,0,0,POR,7:58,historical_postgame,False
+2026-27,Trey Murphy III,BKN,BKN @ POR,2026-12-29,28.75,10,6,1,Trey Murphy III,BKN,BKN @ POR|2026-12-29,1630530,0022600468,Trey Murphy III,0,0,1,POR,28:45,historical_postgame,False
+2026-27,Tyler Bilodeau,BKN,BKN @ POR,2026-12-29,15.016666666666667,6,4,0,Tyler Bilodeau,BKN,BKN @ POR|2026-12-29,1643548,0022600468,Tyler Bilodeau,0,0,0,POR,15:01,historical_postgame,False
+2026-27,Damian Lillard,POR,POR VS. BKN,2026-12-29,25.833333333333332,24,2,3,Damian Lillard,POR,POR VS. BKN|2026-12-29,203081,0022600468,Damian Lillard,1,0,1,POR,25:50,historical_postgame,False
+2026-27,Deni Avdija,POR,POR VS. BKN,2026-12-29,35.733333333333334,34,9,7,Deni Avdija,POR,POR VS. BKN|2026-12-29,1630166,0022600468,Deni Avdija,1,0,1,POR,35:44,historical_postgame,False
+2026-27,Donovan Clingan,POR,POR VS. BKN,2026-12-29,28.85,13,16,1,Donovan Clingan,POR,POR VS. BKN|2026-12-29,1642270,0022600468,Donovan Clingan,1,0,1,POR,28:51,historical_postgame,False
+2026-27,Gary Trent Jr.,POR,POR VS. BKN,2026-12-29,10.35,2,1,0,Gary Trent Jr.,POR,POR VS. BKN|2026-12-29,1629018,0022600468,Gary Trent Jr.,1,0,0,POR,10:21,historical_postgame,False
+2026-27,Ja Morant,POR,POR VS. BKN,2026-12-29,31.183333333333334,11,1,7,Ja Morant,POR,POR VS. BKN|2026-12-29,1629630,0022600468,Ja Morant,1,0,1,POR,31:11,historical_postgame,False
+2026-27,Jrue Holiday,POR,POR VS. BKN,2026-12-29,30.25,23,4,3,Jrue Holiday,POR,POR VS. BKN|2026-12-29,201950,0022600468,Jrue Holiday,1,0,0,POR,30:15,historical_postgame,False
+2026-27,Robert Williams III,POR,POR VS. BKN,2026-12-29,16.733333333333334,12,4,2,Robert Williams III,POR,POR VS. BKN|2026-12-29,1629057,0022600468,Robert Williams III,1,0,0,POR,16:44,historical_postgame,False
+2026-27,Scoot Henderson,POR,POR VS. BKN,2026-12-29,13.883333333333333,0,1,1,Scoot Henderson,POR,POR VS. BKN|2026-12-29,1630703,0022600468,Scoot Henderson,1,0,0,POR,13:53,historical_postgame,False
+2026-27,Sidy Cissoko,POR,POR VS. BKN,2026-12-29,10.666666666666666,5,2,2,Sidy Cissoko,POR,POR VS. BKN|2026-12-29,1631321,0022600468,Sidy Cissoko,1,0,0,POR,10:40,historical_postgame,False
+2026-27,Toumani Camara,POR,POR VS. BKN,2026-12-29,36.53333333333333,8,4,4,Toumani Camara,POR,POR VS. BKN|2026-12-29,1641739,0022600468,Toumani Camara,1,0,1,POR,36:32,historical_postgame,False
+2026-27,Adem Bona,PHI,PHI @ SAC,2026-12-29,18.3,5,13,0,Adem Bona,PHI,PHI @ SAC|2026-12-29,1641737,0022600469,Adem Bona,0,0,0,SAC,18:18,historical_postgame,False
+2026-27,Anfernee Simons,PHI,PHI @ SAC,2026-12-29,26.4,5,2,3,Anfernee Simons,PHI,PHI @ SAC|2026-12-29,1629014,0022600469,Anfernee Simons,0,0,0,SAC,26:24,historical_postgame,False
+2026-27,Dean Wade,PHI,PHI @ SAC,2026-12-29,15.05,6,2,0,Dean Wade,PHI,PHI @ SAC|2026-12-29,1629731,0022600469,Dean Wade,0,0,0,SAC,15:03,historical_postgame,False
+2026-27,Dominick Barlow,PHI,PHI @ SAC,2026-12-29,28.966666666666665,22,3,2,Dominick Barlow,PHI,PHI @ SAC|2026-12-29,1631230,0022600469,Dominick Barlow,0,0,1,SAC,28:58,historical_postgame,False
+2026-27,Jabari Walker,PHI,PHI @ SAC,2026-12-29,12.233333333333333,6,3,0,Jabari Walker,PHI,PHI @ SAC|2026-12-29,1631133,0022600469,Jabari Walker,0,0,0,SAC,12:14,historical_postgame,False
+2026-27,Joel Embiid,PHI,PHI @ SAC,2026-12-29,28.0,18,11,1,Joel Embiid,PHI,PHI @ SAC|2026-12-29,203954,0022600469,Joel Embiid,0,0,1,SAC,27:60,historical_postgame,False
+2026-27,Justin Edwards,PHI,PHI @ SAC,2026-12-29,10.716666666666667,9,1,0,Justin Edwards,PHI,PHI @ SAC|2026-12-29,1642348,0022600469,Justin Edwards,0,0,0,SAC,10:43,historical_postgame,False
+2026-27,Kentavious Caldwell-Pope,PHI,PHI @ SAC,2026-12-29,8.95,0,0,0,Kentavious Caldwell-Pope,PHI,PHI @ SAC|2026-12-29,203484,0022600469,Kentavious Caldwell-Pope,0,0,0,SAC,8:57,historical_postgame,False
+2026-27,Labaron Philon Jr.,PHI,PHI @ SAC,2026-12-29,14.8,7,1,3,Labaron Philon Jr.,PHI,PHI @ SAC|2026-12-29,1642889,0022600469,Labaron Philon Jr.,0,0,0,SAC,14:48,historical_postgame,False
+2026-27,LeBron James,PHI,PHI @ SAC,2026-12-29,23.466666666666665,16,10,11,LeBron James,PHI,PHI @ SAC|2026-12-29,2544,0022600469,LeBron James,0,0,1,SAC,23:28,historical_postgame,False
+2026-27,Tyrese Maxey,PHI,PHI @ SAC,2026-12-29,23.116666666666667,18,2,9,Tyrese Maxey,PHI,PHI @ SAC|2026-12-29,1630178,0022600469,Tyrese Maxey,0,0,1,SAC,23:07,historical_postgame,False
+2026-27,VJ Edgecombe,PHI,PHI @ SAC,2026-12-29,30.0,16,4,4,VJ Edgecombe,PHI,PHI @ SAC|2026-12-29,1642845,0022600469,VJ Edgecombe,0,0,1,SAC,30:00,historical_postgame,False
+2026-27,Alex Karaban,SAC,SAC VS. PHI,2026-12-29,16.133333333333333,8,4,1,Alex Karaban,SAC,SAC VS. PHI|2026-12-29,1642284,0022600469,Alex Karaban,1,0,0,SAC,16:08,historical_postgame,False
+2026-27,Daeqwon Plowden,SAC,SAC VS. PHI,2026-12-29,8.45,8,4,1,Daeqwon Plowden,SAC,SAC VS. PHI|2026-12-29,1631342,0022600469,Daeqwon Plowden,1,0,0,SAC,8:27,historical_postgame,False
+2026-27,Darius Acuff Jr.,SAC,SAC VS. PHI,2026-12-29,30.05,14,6,5,Darius Acuff Jr.,SAC,SAC VS. PHI|2026-12-29,1643411,0022600469,Darius Acuff Jr.,1,0,1,SAC,30:03,historical_postgame,False
+2026-27,De'Andre Hunter,SAC,SAC VS. PHI,2026-12-29,30.416666666666668,4,2,0,De'Andre Hunter,SAC,SAC VS. PHI|2026-12-29,1629631,0022600469,De'Andre Hunter,1,0,1,SAC,30:25,historical_postgame,False
+2026-27,Domantas Sabonis,SAC,SAC VS. PHI,2026-12-29,20.133333333333333,5,11,2,Domantas Sabonis,SAC,SAC VS. PHI|2026-12-29,1627734,0022600469,Domantas Sabonis,1,0,1,SAC,20:08,historical_postgame,False
+2026-27,Dylan Cardwell,SAC,SAC VS. PHI,2026-12-29,14.916666666666666,8,9,1,Dylan Cardwell,SAC,SAC VS. PHI|2026-12-29,1642928,0022600469,Dylan Cardwell,1,0,0,SAC,14:55,historical_postgame,False
+2026-27,Emanuel Sharp,SAC,SAC VS. PHI,2026-12-29,22.166666666666668,0,0,0,Emanuel Sharp,SAC,SAC VS. PHI|2026-12-29,1643567,0022600469,Emanuel Sharp,1,0,0,SAC,22:10,historical_postgame,False
+2026-27,Gabe Vincent,SAC,SAC VS. PHI,2026-12-29,7.45,0,0,1,Gabe Vincent,SAC,SAC VS. PHI|2026-12-29,1629216,0022600469,Gabe Vincent,1,0,0,SAC,7:27,historical_postgame,False
+2026-27,Malik Monk,SAC,SAC VS. PHI,2026-12-29,27.8,14,6,8,Malik Monk,SAC,SAC VS. PHI|2026-12-29,1628370,0022600469,Malik Monk,1,0,0,SAC,27:48,historical_postgame,False
+2026-27,Maxime Raynaud,SAC,SAC VS. PHI,2026-12-29,22.216666666666665,12,4,3,Maxime Raynaud,SAC,SAC VS. PHI|2026-12-29,1642875,0022600469,Maxime Raynaud,1,0,0,SAC,22:13,historical_postgame,False
+2026-27,Precious Achiuwa,SAC,SAC VS. PHI,2026-12-29,20.683333333333334,5,5,0,Precious Achiuwa,SAC,SAC VS. PHI|2026-12-29,1630173,0022600469,Precious Achiuwa,1,0,1,SAC,20:41,historical_postgame,False
+2026-27,Zach LaVine,SAC,SAC VS. PHI,2026-12-29,19.6,7,5,0,Zach LaVine,SAC,SAC VS. PHI|2026-12-29,203897,0022600469,Zach LaVine,1,0,1,SAC,19:36,historical_postgame,False
+2026-27,Alperen Sengun,HOU,HOU @ LAL,2026-12-29,38.15,28,8,6,Alperen Sengun,HOU,HOU @ LAL|2026-12-29,1630578,0022600470,Alperen Sengun,0,0,1,LAL,38:09,historical_postgame,False
+2026-27,Amen Thompson,HOU,HOU @ LAL,2026-12-29,36.68333333333333,15,8,8,Amen Thompson,HOU,HOU @ LAL|2026-12-29,1641708,0022600470,Amen Thompson,0,0,1,LAL,36:41,historical_postgame,False
+2026-27,Clint Capela,HOU,HOU @ LAL,2026-12-29,3.6333333333333333,0,2,0,Clint Capela,HOU,HOU @ LAL|2026-12-29,203991,0022600470,Clint Capela,0,0,0,LAL,3:38,historical_postgame,False
+2026-27,Fred VanVleet,HOU,HOU @ LAL,2026-12-29,29.583333333333332,8,2,3,Fred VanVleet,HOU,HOU @ LAL|2026-12-29,1627832,0022600470,Fred VanVleet,0,0,1,LAL,29:35,historical_postgame,False
+2026-27,Isaiah Crawford,HOU,HOU @ LAL,2026-12-29,11.133333333333333,0,0,0,Isaiah Crawford,HOU,HOU @ LAL|2026-12-29,1642384,0022600470,Isaiah Crawford,0,0,0,LAL,11:08,historical_postgame,False
+2026-27,Jabari Smith Jr.,HOU,HOU @ LAL,2026-12-29,32.88333333333333,13,5,0,Jabari Smith Jr.,HOU,HOU @ LAL|2026-12-29,1631095,0022600470,Jabari Smith Jr.,0,0,1,LAL,32:53,historical_postgame,False
+2026-27,Jae'Sean Tate,HOU,HOU @ LAL,2026-12-29,3.6333333333333333,2,3,2,Jae'Sean Tate,HOU,HOU @ LAL|2026-12-29,1630256,0022600470,Jae'Sean Tate,0,0,0,LAL,3:38,historical_postgame,False
+2026-27,Kevin Durant,HOU,HOU @ LAL,2026-12-29,32.75,16,3,5,Kevin Durant,HOU,HOU @ LAL|2026-12-29,201142,0022600470,Kevin Durant,0,0,1,LAL,32:45,historical_postgame,False
+2026-27,Marcus Smart,HOU,HOU @ LAL,2026-12-29,15.5,6,0,2,Marcus Smart,HOU,HOU @ LAL|2026-12-29,203935,0022600470,Marcus Smart,0,0,0,LAL,15:30,historical_postgame,False
+2026-27,Reed Sheppard,HOU,HOU @ LAL,2026-12-29,23.3,23,1,1,Reed Sheppard,HOU,HOU @ LAL|2026-12-29,1642263,0022600470,Reed Sheppard,0,0,0,LAL,23:18,historical_postgame,False
+2026-27,Steven Adams,HOU,HOU @ LAL,2026-12-29,12.75,2,3,0,Steven Adams,HOU,HOU @ LAL|2026-12-29,203500,0022600470,Steven Adams,0,0,0,LAL,12:45,historical_postgame,False
+2026-27,Adou Thiero,LAL,LAL VS. HOU,2026-12-29,1.9,0,0,0,Adou Thiero,LAL,LAL VS. HOU|2026-12-29,1642876,0022600470,Adou Thiero,1,0,0,LAL,1:54,historical_postgame,False
+2026-27,Austin Reaves,LAL,LAL VS. HOU,2026-12-29,35.2,19,2,7,Austin Reaves,LAL,LAL VS. HOU|2026-12-29,1630559,0022600470,Austin Reaves,1,0,1,LAL,35:12,historical_postgame,False
+2026-27,Bronny James,LAL,LAL VS. HOU,2026-12-29,1.9,0,0,0,Bronny James,LAL,LAL VS. HOU|2026-12-29,1642355,0022600470,Bronny James,1,0,0,LAL,1:54,historical_postgame,False
+2026-27,Carson Cooper,LAL,LAL VS. HOU,2026-12-29,14.55,4,1,1,Carson Cooper,LAL,LAL VS. HOU|2026-12-29,1643721,0022600470,Carson Cooper,1,0,0,LAL,14:33,historical_postgame,False
+2026-27,Collin Sexton,LAL,LAL VS. HOU,2026-12-29,8.216666666666667,6,0,3,Collin Sexton,LAL,LAL VS. HOU|2026-12-29,1629012,0022600470,Collin Sexton,1,0,0,LAL,8:13,historical_postgame,False
+2026-27,Jaden Hardy,LAL,LAL VS. HOU,2026-12-29,1.9,3,1,0,Jaden Hardy,LAL,LAL VS. HOU|2026-12-29,1630702,0022600470,Jaden Hardy,1,0,0,LAL,1:54,historical_postgame,False
+2026-27,Jake LaRavia,LAL,LAL VS. HOU,2026-12-29,17.833333333333332,15,4,1,Jake LaRavia,LAL,LAL VS. HOU|2026-12-29,1631222,0022600470,Jake LaRavia,1,0,1,LAL,17:50,historical_postgame,False
+2026-27,Luka Dončić,LAL,LAL VS. HOU,2026-12-29,34.93333333333333,40,3,10,Luka Dončić,LAL,LAL VS. HOU|2026-12-29,1629029,0022600470,Luka Dončić,1,0,1,LAL,34:56,historical_postgame,False
+2026-27,Matisse Thybulle,LAL,LAL VS. HOU,2026-12-29,24.033333333333335,0,2,2,Matisse Thybulle,LAL,LAL VS. HOU|2026-12-29,1629680,0022600470,Matisse Thybulle,1,0,1,LAL,24:02,historical_postgame,False
+2026-27,Quentin Grimes,LAL,LAL VS. HOU,2026-12-29,29.55,21,6,3,Quentin Grimes,LAL,LAL VS. HOU|2026-12-29,1629656,0022600470,Quentin Grimes,1,0,0,LAL,29:33,historical_postgame,False
+2026-27,Sandro Mamukelashvili,LAL,LAL VS. HOU,2026-12-29,20.2,8,5,2,Sandro Mamukelashvili,LAL,LAL VS. HOU|2026-12-29,1630572,0022600470,Sandro Mamukelashvili,1,0,0,LAL,20:12,historical_postgame,False
+2026-27,Walker Kessler,LAL,LAL VS. HOU,2026-12-29,33.45,13,14,3,Walker Kessler,LAL,LAL VS. HOU|2026-12-29,1631117,0022600470,Walker Kessler,1,0,1,LAL,33:27,historical_postgame,False
+2026-27,Ziaire Williams,LAL,LAL VS. HOU,2026-12-29,16.333333333333332,2,1,0,Ziaire Williams,LAL,LAL VS. HOU|2026-12-29,1630533,0022600470,Ziaire Williams,1,0,0,LAL,16:20,historical_postgame,False
